@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мой дашборд</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Кнопка темы -->
+<button id="кнопкаТемы" class="кнопкаТемы">🌓 Тема</button>
+
+<!-- Навигация -->
+<nav class="навигация">
+  <a href="#приветствие">Обо мне</a>
+  <a href="#достижения">Достижения</a>
+  <a href="#совет">Совет пловцу</a>
+  <a href="#цитата">Цитата</a>
+  <a href="#задачи">Задачи</a>
+</nav>
+
+<!-- Приветствие -->
+<section id="приветствие" class="блок приветствие">
+  <h1>Привет! Я Степан</h1>
+  <p class="подзаголовок">Frontend-энтузиаст 🧑‍💻 | Планирую создавать полезные и красивые сайты</p>
+</section>
+<!-- Погода -->
+<section id="погода" class="блок">
+  <h2>🌤️ Погода в Ногинске</h2>
+  <p id="погодаЭлемент">Загрузка...</p>
+</section>
+<!-- Достижения -->
+<section id="достижения" class="блок">
+  <h2>🏆 Мои достижения</h2>
+  <div class="карточки">
+    <div class="карточка">
+      <h3>🏊‍♂️ 10 км</h3>
+      <p>Проплыл на соревнованиях</p>
+    </div>
+    <div class="карточка">
+      <h3>🌐 Лендинг</h3>
+      <p>Создал первый сайт</p>
+    </div>
+    <div class="карточка">
+      <h3>🌙 Тёмная тема</h3>
+      <p>Добавил переключение темы</p>
+    </div>
+    <div class="карточка">
+      <h3>🎯 25 км</h3>
+      <p>Цель — май 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- Совет пловцу -->
+<section id="совет" class="блок">
+  <h2>💬 Совет пловцу</h2>
+  <blockquote id="советЭлемент">Загрузка...</blockquote>
+  <button id="кнопкаНовыйСовет">Новый совет</button>
+</section>
+
+<!-- Цитата дня -->
+<section id="цитата" class="блок">
+  <h2>✨ Цитата дня</h2>
+  <blockquote id="цитатаЭлемент">Загрузка...</blockquote>
+  <button id="кнопкаЦитата">Новая цитата</button>
+</section>
+
+<!-- Todo List -->
+<section id="задачи" class="блок">
+  <h2>✅ Мои задачи</h2>
+  <form id="формаЗадач">
+    <input type="text" id="полеЗадачи" placeholder="Например: Проплыть 3 км" required>
+    <button type="submit">Добавить</button>
+  </form>
+  <ul id="списокЗадач"></ul>
+</section>
+
+<footer class="футер">
+  <p>Сделано с ❤️ и JavaScript</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
